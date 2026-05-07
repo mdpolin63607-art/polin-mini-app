@@ -1,1 +1,59 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Polin Mini App</title>
+
+  <style>
+    body{
+      background:#0f0f0f;
+      color:white;
+      font-family:Arial;
+      padding:20px;
+    }
+
+    .card{
+      background:#1c1c1c;
+      border-radius:20px;
+      padding:20px;
+      max-width:400px;
+      margin:auto;
+    }
+
+    button{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:15px;
+      background:#00c3ff;
+      color:black;
+      font-size:18px;
+      font-weight:bold;
+      margin-top:15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>🚀 Polin Mini App</h1>
+
+  <h2>Balance: 25,840 PX</h2>
+
+  <button onclick="claim()">
+    Claim Reward
+  </button>
+
+  <p id="text"></p>
+</div>
+
+<script>
+function claim(){
+  document.getElementById('text').innerHTML =
+  'Reward Claimed Successfully ✅';
+}
+</script>
+
+</body>
+</html>
